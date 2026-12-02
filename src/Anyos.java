@@ -17,8 +17,8 @@ public class Anyos {
         System.out.print(PETICION_ANYO);
         anyo = Integer.valueOf(sc.nextLine());
 
-        if(anyo % DIVISOR_4 == 0){
-            if(anyo % DIVISOR_100 == 0){
+        /*if(anyo % DIVISOR_4 == 0){
+            if(anyo % DIVISOR_100 != 0){
 
                 if (anyo % DIVISOR_400 == 0){
                     bisiesto = true;
@@ -27,6 +27,9 @@ public class Anyos {
             else{
                 bisiesto = true;
             }
+        }*/
+        if((anyo % 4 == 0 && anyo % 100 != 0) || (anyo % 400 == 0)){
+            bisiesto = true;
         }
 
         System.out.println(bisiesto? MSG_BISIESTO:MSG_NO_BISIESTO);
